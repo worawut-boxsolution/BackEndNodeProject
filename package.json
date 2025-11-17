@@ -1,6 +1,5 @@
 {
   "name": "backendnodeproject",
-
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -11,6 +10,9 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "express": "^4.21.1"
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "multer": "^2.0.2",
+    "ws": "^8.18.3"
   }
 }
